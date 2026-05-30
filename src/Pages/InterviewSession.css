@@ -1,0 +1,124 @@
+/* --- THEME SYNC --- */
+:root {
+  --bg-main: #0e0e18;
+  --bg-card: #1a1a2b;
+  --accent: #f43f5e;      /* your cherry red */
+  --accent-soft: #f59e0b; /* your sunset orange */
+  --text-main: #f8fafc;
+  --text-dim: #a1a1aa;
+}
+
+/* --- THE FOUNDATION --- */
+.interview-container {
+  min-height: 100vh;
+  background: var(--bg-main);
+  /* Matching your Hero section's radial gradient */
+  background: radial-gradient(circle at center, #252544 0%, #0e0e18 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px 40px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text-main);
+}
+
+/* --- THE TITLE --- */
+.interview-container h2 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--text-main);
+  letter-spacing: 1px;
+}
+
+/* --- THE TIMER --- */
+.timer {
+  color: var(--accent); /* Cherry red timer */
+  font-weight: 700;
+  font-size: 1rem;
+  background: rgba(244, 63, 94, 0.1); /* Soft red tint */
+  padding: 10px 25px;
+  border-radius: 8px; /* Matching your Home page card/button radius */
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* --- THE QUESTION CARD (Matches your Home Card) --- */
+.question-card {
+  background: var(--bg-card);
+  width: 100%;
+  max-width: 700px;
+  padding: 50px;
+  border-radius: 12px; /* Synced to 12px */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* Question numbering text */
+.question-card p strong {
+  color: var(--accent-soft); /* Sunset orange for the count */
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* The actual question text */
+.question-card p:nth-child(2) {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-main);
+  margin-bottom: 30px;
+}
+
+/* --- THE TEXTAREA --- */
+textarea {
+  width: 100%;
+  height: 200px;
+  background: #0e0e18; /* Same as main bg */
+  border: 1px solid var(--text-dim);
+  border-radius: 8px;
+  padding: 20px;
+  color: var(--text-main);
+  font-size: 1.1rem;
+  font-family: inherit;
+  resize: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(244, 63, 94, 0.2);
+}
+
+/* --- NEXT/SUBMIT BUTTON (Matches your Primary style) --- */
+.next-btn {
+  /* Dimensions sync */
+  height: 48px;
+  min-width: 180px;
+  margin-top: 40px;
+  
+  /* Style sync */
+  background: linear-gradient(135deg, var(--accent), var(--accent-soft));
+  color: #0e0e18;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.next-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(244, 63, 94, 0.35);
+  filter: brightness(1.1);
+}

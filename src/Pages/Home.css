@@ -1,0 +1,167 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: radial-gradient(circle at top, #0f0f1a, #070710);
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.nav-btn.primary {
+  background: linear-gradient(135deg, #f43f5e, #fbbf24);
+  border-radius: 8px;
+  color: black;
+}
+
+.nav-btn.logout {
+  background: rgba(255,0,0,0.2);
+  border-radius: 8px;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+}
+
+.hero span {
+  background: linear-gradient(135deg, #f43f5e, #fbbf24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  color: #aaa;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #f43f5e, #fbbf24);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  margin: 10px;
+  color: white;
+}
+
+/* ===== STATS ===== */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px;
+}
+
+.stat-card {
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+}
+
+.stat-card h2 {
+  font-size: 2.5rem;
+}
+
+/* ===== LIVE PREVIEW ===== */
+.live-preview {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.preview-card {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(25px);
+  background: rgba(255,255,255,0.05);
+}
+
+.preview-card textarea {
+  width: 100%;
+  height: 100px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+}
+
+.feedback {
+  margin-top: 10px;
+  color: #fbbf24;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.testimonial-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.testimonial {
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+
+.testimonial:hover {
+  transform: scale(1.05);
+}
+
+.testimonial span {
+  display: block;
+  margin-top: 10px;
+  color: #aaa;
+}

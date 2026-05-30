@@ -1,0 +1,13 @@
+.result{
+text-align:center;
+margin-top:100px;
+}
+
+.result button{
+margin-top:20px;
+padding:12px 25px;
+background:#2563EB;
+color:white;
+border:none;
+border-radius:8px;
+}

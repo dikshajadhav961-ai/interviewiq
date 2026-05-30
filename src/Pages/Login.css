@@ -1,0 +1,130 @@
+/* LOGIN PAGE - MATCHING REGISTER STYLE */
+
+/* MAIN CONTAINER */
+.login-container {
+  min-height: 100vh;
+  background-color: #0f0f1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.login-card {
+  background-color: #1a1a2b;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+/* HEADING */
+.login-card h2 {
+  margin-bottom: 20px;
+  color: #fbbf24;
+}
+
+/* FORM */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* INPUT */
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background-color: #0f0f1a;
+  color: #f8fafc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-form input:focus {
+  border-color: #f43f5e;
+  box-shadow: 0 0 10px rgba(244,63,94,0.3);
+}
+
+/* PASSWORD WRAPPER (for eye icon) */
+
+.password-wrapper {
+  position: relative;
+  width: 100%; /* Ensure it spans the full width of the form */
+}
+
+.password-wrapper span {
+  position: absolute;
+  right: 15px; /* Adjust this so it sits inside the input */
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2; /* Keep it above the input background */
+  color: #a1a1aa;
+}
+
+/* EYE ICON */
+.password-wrapper span {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #a1a1aa;
+}
+
+/* FORGOT PASSWORD */
+.login-form a {
+  font-size: 13px;
+  color: #fbbf24;
+  text-decoration: none;
+}
+
+.login-form a:hover {
+  text-decoration: underline;
+}
+
+/* BUTTON */
+.login-btn {
+  padding: 12px;
+  background: linear-gradient(135deg, #f43f5e, #fbbf24);
+  border: none;
+  border-radius: 8px;
+  color: #0f0f1a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(244,63,94,0.35);
+}
+
+/* REGISTER LINK */
+.register-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #a1a1aa;
+}
+
+.register-link a {
+  color: #f43f5e;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Stop the browser from making inputs white/blue when autofilled */
+.login-form input:-webkit-autofill,
+.login-form input:-webkit-autofill:hover, 
+.login-form input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #f8fafc !important;
+  -webkit-box-shadow: 0 0 0px 1000px #0f0f1a inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}

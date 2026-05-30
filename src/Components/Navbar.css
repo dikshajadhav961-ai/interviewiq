@@ -1,0 +1,109 @@
+/* ELITE GLASSMORPHISM NAVBAR - UPDATED FOR YOUR COMPONENT */
+.main-navbar {
+  position: fixed;    
+  top: 0;             
+  left: 0;
+  width: 100%;        
+  height: 70px;       
+  z-index: 2000;      
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;      
+  background: rgba(15, 15, 26, 0.8); 
+  backdrop-filter: blur(15px) saturate(150%); 
+  border-bottom: 1px solid rgba(244, 63, 94, 0.2); 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  box-sizing: border-box; 
+}
+
+/* Logo Section for Adjacent Icon and Text */
+.logo-link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Icon aur text ke beech ka gap */
+}
+
+.logo-icon {
+  width: 35px;
+  height: 35px;
+  background: linear-gradient(135deg, #f43f5e, #be123c);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 900;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 15px rgba(244, 63, 94, 0.3);
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff; /* White text for "Interview" */
+  letter-spacing: -0.5px;
+}
+
+.text-highlight {
+  color: #f43f5e; /* Rose color for "IQ" */
+}
+
+/* Nav Links Styling */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-links li a {
+  color: #94a3b8; 
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect: Bottom Line */
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #f43f5e;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #f43f5e;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* Responsive Fixes */
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 15px;
+  }
+  .nav-links li a {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-navbar {
+    padding: 0 20px;
+  }
+  .logo-text {
+    display: none; /* Mobile pe sirf IQ icon dikhega space bachane ke liye */
+  }
+}

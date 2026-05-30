@@ -1,0 +1,93 @@
+.cart-card {
+    background: #1a1a1d; /* Matches your dashboard background */
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    color: white;
+}
+
+.cart-title {
+    color: #ffcc00; /* Gold color from your logo */
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.cart-items-list {
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    background: #252529;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.cart-item:hover {
+    transform: translateX(5px);
+    border-left: 4px solid #ffcc00;
+}
+
+.item-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-name {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.item-price {
+    color: #ff4d4d; /* Red accent for price */
+    font-weight: bold;
+}
+
+.cart-footer {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.cart-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.total-amount {
+    color: #ffcc00;
+}
+
+.btn-razorpay {
+    width: 100%;
+    padding: 12px;
+    background: #ffcc00;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-razorpay:hover {
+    background: #e6b800;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
